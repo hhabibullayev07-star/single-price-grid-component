@@ -89,6 +89,7 @@ input {
   margin-left: auto;
   margin-right: auto;
   margin-top: 162px;
+  border-radius: 10px;
   background-color: white;
 }
 
@@ -136,10 +137,10 @@ input {
 .box-bottom {
   max-width: 100%;
   display: flex;
-  background-color: #2ab3b1;
 }
 
 .box-bottom-left {
+  background-color: #2ab3b1;
   width: 50%;
 }
 
@@ -216,6 +217,7 @@ input {
 
 .box-bottom-right {
   width: 50%;
+  background-color: #4fbebc;
 }
 
 .box-bottom-right-title {
@@ -243,4 +245,28 @@ input {
   padding-right: 40px;
   margin-bottom: 40px;
   opacity: 75%;
+}
+
+@media (max-width: 650px) {
+  body {
+    padding: 0 32px;
+  }
+  .container {
+    margin-top: 72px;
+    margin-bottom: 62px;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .box-bottom {
+    flex-direction: column;
+  }
+  .box-bottom-left,
+  .box-bottom-right {
+    width: 100%;
+  }
+  .btn {
+    width: calc(100% - 80px);
+    padding: 15px 0;
+    text-align: center;
+  }
 }
